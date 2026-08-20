@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there, I'm Kanchan Ghode! 👋
 
-<!--
-**kanchanghode/kanchanghode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Analyst | Machine Learning Enthusiast**
 
-Here are some ideas to get you started:
+I am a Computer Engineering student at SVPCET, Nagpur, passionate about uncovering insights from complex datasets. I enjoy diving into data cleaning, exploratory data analysis, and building predictive models to solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm Up To
+*   🔭 **Currently building:** Machine learning models using **Scikit-learn** and expanding my data analysis toolkit.
+*   🌱 **Currently exploring:** Advanced data visualization techniques in **Tableau** and **Python**.
+*   🏆 **Recent Highlights:** 
+    *   Completed the **Deloitte Data Analytics Job Simulation**, leveraging Excel and Tableau for business insights.
+    *   Completed the **Quantium Data Analytics Job Simulation**, focusing on practical data analysis using Pandas, NumPy, and Matplotlib.
+
+### 🛠️ Tech Stack
+*   **Languages:** Python, SQL, C, Java
+*   **Data Analysis & Visualization:** Pandas, NumPy, Matplotlib, Seaborn, Tableau, Excel
+*   **Machine Learning:** Scikit-learn, Statsmodels
+*   **Tools:** Jupyter Notebook, Git, GitHub
+
+### 📈 GitHub Stats
+![Kanchan's GitHub stats](https://github-readme-stats.vercel.app/api?username=kanchanghode&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kanchanghode&layout=compact&theme=radical)
+
+### 📫 Let's Connect!
+*   **LinkedIn:** [linkedin.com/in/kanchan-g-k18](https://www.linkedin.com/in/kanchan-g-k18/)
+*   **Kaggle:** [kaggle.com/kanchanghode](https://www.kaggle.com/kanchanghode)
