@@ -17,10 +17,6 @@ I am a Computer Engineering student at SVPCET, Nagpur, passionate about uncoveri
 *   **Machine Learning:** Scikit-learn, Statsmodels
 *   **Tools:** Jupyter Notebook, Git, GitHub
 
-### 📈 GitHub Stats
-![Kanchan's GitHub stats](https://github-readme-stats.vercel.app/api?username=kanchanghode&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kanchanghode&layout=compact&theme=radical)
-
 ### 📫 Let's Connect!
 *   **LinkedIn:** [linkedin.com/in/kanchan-g-k18](https://www.linkedin.com/in/kanchan-g-k18/)
 *   **Kaggle:** [kaggle.com/kanchanghode](https://www.kaggle.com/kanchanghode)
